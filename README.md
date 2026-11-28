@@ -31,3 +31,17 @@ S1 covers the accounting examples, 90,000 simulated experiments and 180,000 inte
 `README_S1.md`, `README_S3.md` and `README_S5.md` give full replay commands. Send replay outputs to new directories. `README_S2.md` describes the prospective instruments and the separately held original grading references. The constructed intake exercise uses those references. The S5 reference keys apply to the separate completed experiments and are included with the data. The paired HTML audit views open locally, and the optional browser check requires Python Playwright and a local Chromium executable. Its README gives the command.
 
 See `CITATION.cff` for the study title and author. Cite the associated data deposit once its persistent identifier is assigned.
+
+## Manuscript submission
+
+**Title:** Measuring Generative AI Productivity After
+Verification and Rework: A Contribution-Level Approach
+
+- Journal: International Journal of Information Management
+- Publisher: Elsevier
+- Article type: Research Methods Articles
+- Submitted: 28 November 2026, 22:37 AST
+- Manuscript version: v1.8
+- Status: Submitted
+- Data: https://doi.org/10.7910/DVN/7ZKBKJ
+
