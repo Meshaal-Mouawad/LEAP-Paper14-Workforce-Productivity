@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, cite the associated study and data deposit when their identifiers are available."
+title: "Measuring Generative AI Productivity After Verification and Rework: A Contribution-Level Approach"
+type: software
+authors:
+  - family-names: Mouawad
+    given-names: Meshaal Obaid
+    orcid: "https://orcid.org/0000-0002-1152-8324"

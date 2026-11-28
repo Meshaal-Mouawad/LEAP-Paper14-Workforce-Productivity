@@ -1,2 +1,33 @@
-# LEAP-Paper14-Workforce-Productivity
-Code for Measuring Generative AI Productivity After Verification and Rework: A Contribution-Level Approach.
+# Measuring Generative AI Productivity After Verification and Rework: A Contribution-Level Approach
+
+This repository contains the analysis code for a contribution-level accounting method. It reproduces constructed work-record checks, two frozen simulation screens, an earlier AI-agent baseline and a matched producer-only versus producer–reviewer experiment. Each evidence component retains its original provenance.
+
+## Setup
+
+Use Python 3.12 or 3.13 and a working copy of the [code repository](https://github.com/Meshaal-Mouawad/LEAP-Paper14-Workforce-Productivity). From its root, extract `Paper14_Research_Data.zip` from the associated research data deposit and install the pinned simulation dependencies:
+
+```sh
+python -m zipfile -e Paper14_Research_Data.zip .
+python -m pip install -r requirements.txt
+```
+
+Read `README_DATA.md` for file roles and evidence classes. The data archive supplies the `evidence/`, `experiment/`, `fixtures/`, `protocol/` and `tasks/` data and the matched audit views. On a system with `sha256sum`, `sha256sum -c SHA256SUMS_DATA.txt` checks the extracted data files.
+
+## Verify saved evidence
+
+```sh
+python -m unittest discover -s tools -p 'test_reconcile_worklog.py'
+python -m unittest discover -s tools -p 'test_plan_and_analyse.py'
+python tools/p8_verify_frozen_results.py .
+python tools/verify_stat01_saved_results.py
+python tools/verify_agent_evidence.py
+python experiment/scripts/verify_replay.py
+```
+
+S1 covers the accounting examples, 90,000 simulated experiments and 180,000 interval endpoints. S3 covers the additional interval screen, which includes the original draws and evaluates five methods over 280,000 simulated experiments. S4 checks the earlier AI-agent run, including acceptance, critical quality, grade agreement and elapsed model invocation durations. S5 replays the observed agent responses and timing receipts for 24 paired cases and a separate 12-case diagnostic. The S5 replay uses only the Python standard library and makes zero model calls.
+
+## Replay and prospective instruments
+
+`README_S1.md`, `README_S3.md` and `README_S5.md` give full replay commands. Send replay outputs to new directories. `README_S2.md` describes the prospective instruments and the separately held original grading references. The constructed intake exercise uses those references. The S5 reference keys apply to the separate completed experiments and are included with the data. The paired HTML audit views open locally, and the optional browser check requires Python Playwright and a local Chromium executable. Its README gives the command.
+
+See `CITATION.cff` for the study title and author. Cite the associated data deposit once its persistent identifier is assigned.
