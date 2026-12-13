@@ -45,3 +45,20 @@ Verification and Rework: A Contribution-Level Approach
 - Status: Submitted
 - Data: https://doi.org/10.7910/DVN/7ZKBKJ
 
+
+## Publication Status
+
+- Final revision: R45
+- Journal: Information Systems (Elsevier)
+- Article type: Research paper
+- Submitted: 13 December 2026, 19:39 AST
+- Status: Submitted
+- Research evidence: 340 checksum-verified files
+- Harvard Dataverse DOI: https://doi.org/10.7910/DVN/7ZKBKJ
+
+### Manuscript Title
+
+Literate Programming–Based AI Productivity Assessment:
+Code Rework in Software Development and Verification
+in Business Document Preparation
+

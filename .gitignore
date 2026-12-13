@@ -21,3 +21,14 @@ experiment/scripts/*
 /private/
 /submission/
 .DS_Store
+
+# Private submission materials
+/submission/
+/private/
+/correspondence/
+*.aux
+*.log
+*.out
+*.synctex.gz
+.DS_Store
+
