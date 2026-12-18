@@ -1,3 +1,28 @@
+<!-- CURRENT-PUBLICATION-STATUS-START -->
+
+## Current Publication Status
+
+**LEAP Paper 14 — R47.2**
+
+**Title:** Literate Programming–Based AI Productivity Assessment:
+Code Rework in Software Development and Verification in Business
+Document Preparation
+
+- Journal: Information and Software Technology (Elsevier)
+- Article type: Research paper
+- Transfer confirmed: 16 December 2026
+- Previous manuscript ID: INFOSYS-D-26-01373
+- Status: Transferred; editorial-office changes approved
+- Current manuscript revision: R47.2
+- References: 36
+- Target-journal references: 9
+- Reviewer evidence: 340 checksum-verified files
+- Research code: Available through this GitHub repository
+- Harvard Dataverse: Publication pending
+- Reserved DOI: 10.7910/DVN/7ZKBKJ (not yet publicly active)
+
+<!-- CURRENT-PUBLICATION-STATUS-END -->
+
 # Measuring Generative AI Productivity After Verification and Rework: A Contribution-Level Approach
 
 This repository contains the analysis code for a contribution-level accounting method. It reproduces constructed work-record checks, two frozen simulation screens, an earlier AI-agent baseline and a matched producer-only versus producer–reviewer experiment. Each evidence component retains its original provenance.
@@ -67,4 +92,3 @@ Verification and Rework: A Contribution-Level Approach
 Literate Programming–Based AI Productivity Assessment:
 Code Rework in Software Development and Verification
 in Business Document Preparation
-
