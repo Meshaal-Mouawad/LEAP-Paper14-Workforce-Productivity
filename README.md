@@ -2,9 +2,15 @@
 
 This repository contains the analysis code for a contribution-level accounting method. It reproduces constructed work-record checks, two frozen simulation screens, an earlier AI-agent baseline and a matched producer-only versus producer–reviewer experiment. Each evidence component retains its original provenance.
 
+## Research data availability
+
+> **Dataset under review before publication.** The Harvard Dataverse record is an unpublished draft. The reserved DOI `10.7910/DVN/7ZKBKJ` will become active when the dataset is published.
+
+The [analysis code](./tools/) is public. Reproducing the analyses below also requires `Paper14_Research_Data.zip`, which is pending release.
+
 ## Setup
 
-Use Python 3.12 or 3.13 and a working copy of the [code repository](https://github.com/Meshaal-Mouawad/LEAP-Paper14-Workforce-Productivity). From its root, extract `Paper14_Research_Data.zip` from the associated research data deposit and install the pinned simulation dependencies:
+Use Python 3.12 or 3.13 and a working copy of the [code repository](https://github.com/Meshaal-Mouawad/LEAP-Paper14-Workforce-Productivity). Once the dataset is published, download `Paper14_Research_Data.zip` to the repository root. Run the following commands to extract the data and install the pinned dependencies.
 
 ```sh
 python -m zipfile -e Paper14_Research_Data.zip .
@@ -30,7 +36,7 @@ S1 covers the accounting examples, 90,000 simulated experiments and 180,000 inte
 
 `README_S1.md`, `README_S3.md` and `README_S5.md` give full replay commands. Send replay outputs to new directories. `README_S2.md` describes the prospective instruments and the separately held original grading references. The constructed intake exercise uses those references. The S5 reference keys apply to the separate completed experiments and are included with the data. The paired HTML audit views open locally, and the optional browser check requires Python Playwright and a local Chromium executable. Its README gives the command.
 
-See `CITATION.cff` for the study title and author. Cite the associated data deposit once its persistent identifier is assigned.
+See `CITATION.cff` for the study title and author. Cite the dataset using the reserved DOI after publication.
 
 ## Manuscript submission
 
@@ -43,7 +49,7 @@ Verification and Rework: A Contribution-Level Approach
 - Submitted: 28 November 2026, 22:37 AST
 - Manuscript version: v1.8
 - Status: Submitted
-- Data: https://doi.org/10.7910/DVN/7ZKBKJ
+- [Research data](#research-data-availability) — under review, publication pending.
 
 
 ## Publication Status
@@ -54,7 +60,7 @@ Verification and Rework: A Contribution-Level Approach
 - Submitted: 13 December 2026, 19:39 AST
 - Status: Submitted
 - Research evidence: 340 checksum-verified files
-- Harvard Dataverse DOI: https://doi.org/10.7910/DVN/7ZKBKJ
+- [Research data](#research-data-availability) — under review, publication pending.
 
 ### Manuscript Title
 
